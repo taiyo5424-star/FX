@@ -1,9 +1,9 @@
 {
  "status": "OK",
- "checked_at": "2026-12-11 23:59:00+00:00",
- "data_last_bar": "2026-12-11 23:59:00+00:00",
- "max_move30_pips_24h": 22.6,
- "max_move30_pips_6h": 5.7,
+ "checked_at": "2026-12-18 23:59:00+00:00",
+ "data_last_bar": "2026-12-18 23:59:00+00:00",
+ "max_move30_pips_24h": 31.9,
+ "max_move30_pips_6h": 15.8,
  "halt_until": null,
  "reason": "",
  "thresholds": {
